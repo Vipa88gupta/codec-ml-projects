@@ -1,14 +1,15 @@
-# Customer Churn Prediction
-Predicts which telecom customers are likely to leave.
+# Spam Email Classifier
+Detects spam emails using TF-IDF features, comparing Naive Bayes and Linear SVM.
 
-**Data:** [IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d)
+**Data:** [Enron-Spam](https://github.com/MWiechmann/enron_spam_data), duplicates removed.
 
-**Run:** `pip install -r requirements.txt` then `python churn_prediction.py`
+**Run:** `pip install -r requirements.txt` then `python spam_classifier.py`
 
-**Method:** Logistic Regression and Random Forest compared with 5-fold cross-validation, with balanced class weights.
+| Model (20% test set) | Accuracy |
+|---|---|
+| Naive Bayes | 98.6% |
+| Linear SVM | 99.1% |
 
-**Results (Random Forest, test set):** ROC-AUC 0.84, churn recall 77%, churn precision 53%.
+**Limitation:** trained on older corporate email, so accuracy on today's spam will likely be lower.
 
-**Key factors:** short tenure, month-to-month contracts, charges, and lack of online security or tech support.
-
-![Key factors](key_factors.png)
+![Confusion matrix](confusion_matrix.png)
