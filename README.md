@@ -14,7 +14,7 @@ Detects spam emails using TF-IDF features, comparing Naive Bayes and Linear SVM.
 
 **Limitation:** the emails are old corporate mail, so accuracy on today's spam will likely be lower.
 
-![Confusion matrix](spam-email-classifier/confusion_matrix.png)
+![Confusion matrix](confusion_matrix.png)
 
 ## 2. Customer Churn Prediction
 Predicts which telecom customers are likely to leave, comparing Logistic Regression and Random Forest with 5-fold cross-validation.
@@ -25,11 +25,11 @@ Predicts which telecom customers are likely to leave, comparing Logistic Regress
 
 **Key factors:** tenure, contract type, charges, online security and tech support
 
-![Key factors](customer-churn-prediction/key_factors.png)
+![Key factors](key_factors.png)
 
 ## How to run
 ```bash
-cd spam-email-classifier        # or customer-churn-prediction
 pip install -r requirements.txt
-python spam_classifier.py       # or churn_prediction.py
+python spam_classifier.py
+python churn_prediction.py
 ```
